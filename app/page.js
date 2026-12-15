@@ -40,7 +40,12 @@ export default async function Home() {
           "Não foi possível carregar o total de conteúdos agora."
         )}
       </p>
-      <a className="link" href={TABNEWS_URL} target="_blank" rel="noopener noreferrer">
+      <a
+        className="link"
+        href={TABNEWS_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Acesse o site oficial do TabNews →
       </a>
     </main>
